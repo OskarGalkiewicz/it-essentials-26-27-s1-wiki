@@ -1,11 +1,12 @@
 # Personages
 
-De belangrijkste personages uit dit universum.
+**De belangrijkste spelers uit de kwalificaties voor het WK basketbal 2027.**
 
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
-
-| Naam | Rol | Eerste verschijning |
+| Naam | Positie | Eerste verschijning |
 |---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Marcquise Reed | Point Guard / Shooting Guard | WK-kwalificaties 2027 |
+| Tornike Shengelia | Power Forward | WK-kwalificaties 2027 |
+| Travante Williams | Shooting Guard / Small Forward | WK-kwalificaties 2027 |
+| Mario Hezonja | Small Forward | WK-kwalificaties 2027 |
+| Retin Obasohan | Point Guard / Shooting Guard | WK-kwalificaties 2027 |
+
