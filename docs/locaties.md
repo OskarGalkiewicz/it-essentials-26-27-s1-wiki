@@ -1,12 +1,11 @@
 # Locaties
 
-De plaatsen waar dit universum zich afspeelt.
+De plaatsen waar het WK basketbal 2027 zich afspeelt.
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+## Lusail Multipurpose Hall
 
-## VUL AAN
+Deze sporthal ligt in Lusail, een stad in Qatar vlak bij Doha. Verschillende nationale basketbalploegen komen hier samen om hun wedstrijden te spelen. Het is een van de belangrijkste locaties van het WK 2027.
 
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
 
 ## VUL AAN
 
