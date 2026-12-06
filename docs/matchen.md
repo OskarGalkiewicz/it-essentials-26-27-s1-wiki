@@ -12,3 +12,29 @@ In de finale speelde Duitsland tegen Servië. Duitsland won de wedstrijd met 83-
 
 Een van de belangrijkste spelers was Dennis Schröder. Hij speelde een grote rol in de overwinning.
 
+
+
+Door zijn sterke prestaties werd Dennis Schröder uitgeroepen tot MVP (Most Valuable Player) van het toernooi.
+
+
+
+Canada eindigde op de derde plaats na een overwinning tegen de Verenigde Staten.
+
+
+
+In 2027 krijgt Duitsland opnieuw de kans om zijn wereldtitel te verdedigen tijdens het WK basketbal in Qatar.
+
+
+
+\*\*Eindstand WK 2023:\*\*
+
+&#x20;1. Duitsland
+
+&#x20;2. Servië
+
+&#x20;3. Canada
+
+
+
+\*\*MVP:\*\* Dennis Schröder
+
